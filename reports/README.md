@@ -1,0 +1,1 @@
+Generated charts, backtest tables, and holdings are excluded from this repository snapshot. Recreate them locally after supplying the required data. Review data-provider terms before sharing generated outputs.
